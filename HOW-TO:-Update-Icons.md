@@ -7,5 +7,6 @@ To create an icon I use [elgato's icon creator](https://www.elgato.com/gaming/ke
 3) Move your icon into the correct folder in the Images folder.  Default location: C:\Program Files (x86)\SCRIBE StreamDeck\Images
 
 _Here is an example:_
-Function in the xml document: `<function name="IFNULL" value="IF(ISNULLOREMPTY(),NULL,)"/>`
-Icon name needs to be "IFNULL" (without quotes).  This function is in the `<UserDefined>` section of the xml so the icon needs to go in the "UserDefined" folder in the images folder.
+* Function in the xml document: `<function name="IFNULL" value="IF(ISNULLOREMPTY(),NULL,)"/>`.
+* Icon name needs to be "IFNULL" (without quotes).  
+* This function is in the `<UserDefined>` section of the xml so the icon needs to go in the "UserDefined" folder in the images folder.
