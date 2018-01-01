@@ -2,6 +2,7 @@
 * **[MIT Licensing](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/MIT-License)**
 * **[Overview](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/Overview)**
 * **[Installation](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/HOW-TO:-Install)**
+* **[Uninstall](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/HOW-TO:-Uninstall)**
 * **Usage:**
    * [Update Icons](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/HOW-TO:-Update-Icons)
    * [Create New User Functions](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/HOW-TO:-Add-New-User-Functions)
