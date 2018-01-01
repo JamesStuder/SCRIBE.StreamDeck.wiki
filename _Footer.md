@@ -1,0 +1,1 @@
+If you experience any issues please check the [troubleshooting page](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/Troubleshooting) or open a new [issue](https://github.com/medicstuder/SCRIBE.StreamDeck/issues).
