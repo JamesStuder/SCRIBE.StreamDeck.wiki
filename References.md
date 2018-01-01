@@ -1,5 +1,6 @@
 * [MIT License - Open Source Initiative](https://opensource.org/licenses/MIT)
 * [Stream Deck by elgato](https://www.elgato.com/en/gaming/stream-deck)
+* [elgato Icon Creator](https://www.elgato.com/gaming/keycreator)
 * [SCRIBE](https://www.scribesoft.com/)
 * [SCRIBE Online](https://app.scribesoft.com/#!/login)
 * [.NET wrapper for Stream Deck by Christian Wischenbart](https://github.com/OpenStreamDeck/StreamDeckSharp)
