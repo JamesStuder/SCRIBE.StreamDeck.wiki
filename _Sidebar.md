@@ -5,6 +5,7 @@
 * **[Upgrade](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/HOW-TO:-Upgrade)**
 * **[Uninstall](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/HOW-TO:-Uninstall)**
 * **Usage:**
+   * [Basic Usage](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/HOW-TO:-Basic)
    * [Update Icons](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/HOW-TO:-Update-Icons)
    * [Create New User Functions](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/HOW-TO:-Add-New-User-Functions)
 * **[Troubleshooting](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/Troubleshooting)**
