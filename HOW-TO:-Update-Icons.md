@@ -1,5 +1,5 @@
 **Creating Icons**
-To create an icon I use [elgato's icon creator](https://www.elgato.com/gaming/keycreator).
+* To create an icon I use [elgato's icon creator](https://www.elgato.com/gaming/keycreator).
 
 **Setting Icon For Function**
 1) Create your icon and save it to your computer.
