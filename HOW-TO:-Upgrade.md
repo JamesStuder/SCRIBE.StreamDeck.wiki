@@ -12,7 +12,7 @@ Latest version can be found [here](https://github.com/medicstuder/SCRIBE.StreamD
 1) Download the zip file containing the latest release source code from the link above.
 2) Compile the code.
 3) Here you have 2 options to upgrade:
-     * Use the compiled installer in the debug or release folder in installer project folder. Go to the above "UPgrade By 
+     * Use the compiled installer in the debug or release folder in installer project folder. Go to the above "Upgrade By 
        Installer" section.
      * Use the compiled program in the bin\debug or bin\release folder in the SCRIBE.StreamDeck project. Copy everything 
        in the bin folder you built to and copy the contents to the location you want the program in.
