@@ -20,3 +20,5 @@ On start this application will end the stock Stream Deck application before star
 * User Defined - Folder containing user created functions. 
 
 When a folder button is pressed the buttons will refresh with the functions that are in that folder.  This matches what is in these folders in the SCRIBE Online application.  Because there are only 15 buttons (top left always used for back) this leaves only 14 functions that can be viewed at once.  If there are more functions then can be displayed you will see an ellipses (...) button in the bottom right corner button on the stream deck.  Also when you go into a folder the back button will take you one level back.  It only exits the program from the home screen.
+
+If the Stream Deck is not attached this application will not launch.
