@@ -12,4 +12,5 @@
    * [Change What Is Paste](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/HOW-TO:-Change-What-Is-Paste)
    * [Backup & Restore](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/HOW-TO:-Backup-&-Restore)
 * **[Troubleshooting](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/Troubleshooting)**
+* **[F.A.Q.](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/F.A.Q)**
 * **[References](https://github.com/medicstuder/SCRIBE.StreamDeck/wiki/References)**
